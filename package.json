@@ -80,7 +80,8 @@
     "tw-animate-css": "^1.3.4",
     "vaul": "^1.1.2",
     "vite-tsconfig-paths": "^6.0.2",
-    "zod": "^4.4.3"
+    "zod": "^4.4.3",
+    "@fisiohub/fisiovision-engine": "github:Roplentz/fisiovision#dee9848a9ca3dd07639857322d9066b31ad98f64"
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",

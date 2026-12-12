@@ -13,7 +13,7 @@ import {
   mean as coreMean,
   mediaPipeFrameToMotionFrame,
   type MotionLandmark,
-} from "../../packages/motion-core/src";
+} from "@fisiohub/fisiovision-engine/motion-core";
 
 function expectArraysClose(actual: number[], expected: number[], precision = 10): void {
   expect(actual).toHaveLength(expected.length);

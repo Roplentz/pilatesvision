@@ -8,5 +8,9 @@ export default defineConfig({
     build: {
       cssMinify: false,
     },
+    // O motor de movimento vem do repositório fisiovision como código TypeScript
+    ssr: {
+      noExternal: ["@fisiohub/fisiovision-engine"],
+    },
   },
 });

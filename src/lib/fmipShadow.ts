@@ -2,7 +2,7 @@ import {
   analyzeSquatSeries,
   mediaPipeSeriesToMotionSeries,
   type MediaPipeLandmarkLike,
-} from "../../packages/motion-core/src";
+} from "@fisiohub/fisiovision-engine/motion-core";
 import type { AutoMetricsSummary } from "./poseMetrics";
 
 export interface FmipShadowFrame {

@@ -5,6 +5,7 @@
     "": {
       "name": "tanstack_start_ts",
       "dependencies": {
+        "@fisiohub/fisiovision-engine": "github:Roplentz/fisiovision#dee9848a9ca3dd07639857322d9066b31ad98f64",
         "@fontsource-variable/inter": "^5.2.8",
         "@fontsource/outfit": "^5.2.8",
         "@hookform/resolvers": "^5.2.2",
@@ -208,6 +209,8 @@
     "@eslint/object-schema": ["@eslint/object-schema@2.1.7", "", {}, "sha512-VtAOaymWVfZcmZbp6E2mympDIHvyjXs/12LqWYjVw6qjrfF+VK+fyG33kChz3nnK+SU5/NeHOqrTEHS8sXO3OA=="],
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.4.1", "", { "dependencies": { "@eslint/core": "^0.17.0", "levn": "^0.4.1" } }, "sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA=="],
+
+    "@fisiohub/fisiovision-engine": ["@fisiohub/fisiovision-engine@github:Roplentz/fisiovision#dee9848", { "peerDependencies": { "zod": "^4.4.3" }, "optionalPeers": ["zod"] }, "Roplentz-fisiovision-dee9848", "sha512-9tseQ0Y1WfXVIvaGKOtpsEO0E+AwEwVb0ASTjQLqgW0KW2yHz370fxW34dPcYtoySoakxVyQphRAXBoTse93EQ=="],
 
     "@floating-ui/core": ["@floating-ui/core@1.7.5", "", { "dependencies": { "@floating-ui/utils": "^0.2.11" } }, "sha512-1Ih4WTWyw0+lKyFMcBHGbb5U5FtuHJuujoyyr5zTaWS5EYMeT6Jb2AuDeftsCsEuchO+mM2ij5+q9crhydzLhQ=="],
 

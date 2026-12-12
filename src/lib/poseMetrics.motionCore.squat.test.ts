@@ -1,12 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { mediaPipeFrameToMotionFrame } from "../adapters/mediapipe";
-import { DEFAULT_SQUAT_DETECTOR, detectSquatRepetitions, sampleSquatFrame } from "./squat";
+import { mediaPipeFrameToMotionFrame } from "@fisiohub/fisiovision-engine/motion-core";
 import {
-  DEFAULT_DETECTOR,
-  detectReps,
-  sampleFromLandmarks,
-  type Landmark,
-} from "../../../../src/lib/poseMetrics";
+  DEFAULT_SQUAT_DETECTOR,
+  detectSquatRepetitions,
+  sampleSquatFrame,
+} from "@fisiohub/fisiovision-engine/motion-core";
+import { DEFAULT_DETECTOR, detectReps, sampleFromLandmarks, type Landmark } from "./poseMetrics";
 
 function makePose(): Landmark[] {
   const landmarks = Array.from({ length: 33 }, () => ({ x: 0.5, y: 0.5, visibility: 0.9 }));
